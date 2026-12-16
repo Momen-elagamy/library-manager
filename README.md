@@ -10,6 +10,11 @@ A Django web app for a small library: a book catalog, user registration, profile
 - `borrowed`: `BorrowedBook` linking a user, a book, borrow time and return date
 - Django admin
 
+## What is interesting here
+
+- Borrowing is a rule, not a form: a borrow refuses a book that is already out and stamps a two-week return date instead of trusting the caller.
+- Staff and regular users get different loan lists: staff see every loan, a user sees only their own.
+
 ## Tech stack
 
 Python, Django, PostgreSQL, Pillow (image fields), HTML, JavaScript. The repository has no `requirements.txt`.
