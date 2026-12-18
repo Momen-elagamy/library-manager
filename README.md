@@ -1,5 +1,13 @@
 # Library Manager
 
+> **Live demo:** <https://momen-demo-library.vercel.app>
+>
+> Demo login - Username: `demo@demo.com` | Password: `Demo1234!`
+>
+> Seeded with realistic data so every page has something to show.
+
+
+
 A Django web app for a small library: a book catalog, user registration, profiles and a record of borrowed books.
 
 ## What is in the code
